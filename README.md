@@ -1,99 +1,75 @@
+
+---
+
 # Conceptual Study of Qubits
 
 ## Overview
 
-This project presents a **conceptual and mathematical study of qubits**, the fundamental unit of quantum information.
-The goal is to build a solid theoretical foundation, supported by simple computational experiments using **Qiskit**, without requiring access to real quantum hardware.
+This project presents a **conceptual study of qubits**, the fundamental unit of quantum information.
+Its main goal is to build a clear and structured theoretical foundation, supported by simple computational experiments using **Qiskit**, without requiring access to real quantum hardware.
 
-The study covers the mathematical formalism of qubits, their geometric interpretation via the Bloch sphere, and the probabilistic nature of quantum measurement.
+The study explores how qubits are mathematically described, how they can be visualized geometrically using the Bloch sphere, and how measurement introduces probabilistic behavior in quantum systems.
 
 ---
 
 ## Objectives
 
-* Understand the qubit as a **state vector in Hilbert space**
-* Explore **superposition** and **measurement**
-* Visualize qubit states using the **Bloch sphere**
-* Apply **probability amplitudes** and the Born rule
-* Validate concepts through **quantum circuit simulation**
+* Understand the qubit as an abstract **state representation** in quantum mechanics
+* Explore the principles of **superposition** and **measurement**
+* Visualize qubit states through the **Bloch sphere**
+* Interpret measurement outcomes using **quantum probability**
+* Validate theoretical concepts using **quantum circuit simulations**
 
 ---
 
 ## Theoretical Background
 
-### Qubit as a State Vector
+### Qubit as a State Representation
 
-A qubit is represented as a linear combination of basis states:
+A qubit is the basic unit of quantum information and represents the state of a quantum system.
+Unlike a classical bit, which can only be in one of two definite states, a qubit can be described as a combination of multiple states at the same time.
 
-[
-|\psi\rangle = \alpha|0\rangle + \beta|1\rangle
-]
-
-where:
-
-* ( \alpha, \beta \in \mathbb{C} )
-* ( |\alpha|^2 + |\beta|^2 = 1 )
-
-This normalization ensures valid probability outcomes upon measurement.
+This representation is defined in an abstract mathematical space and must satisfy normalization conditions to ensure that measurement outcomes correspond to valid probabilities.
 
 ---
 
 ### Bloch Sphere Representation
 
-Any pure qubit state can be parametrized as:
+The Bloch sphere is a geometric model used to represent the state of a single qubit.
+In this model, each possible pure qubit state corresponds to a point on the surface of a sphere.
 
-[
-|\psi\rangle = \cos(\theta/2)|0\rangle + e^{i\phi}\sin(\theta/2)|1\rangle
-]
-
-where:
-
-* ( \theta \in [0, \pi] )
-* ( \phi \in [0, 2\pi] )
-
-The Bloch sphere maps the two-dimensional Hilbert space into a three-dimensional geometric representation, making qubit states more intuitive to visualize.
+This representation transforms an abstract mathematical description into a visual and intuitive framework, making it easier to understand how qubit states change under quantum operations and measurements.
 
 ---
 
 ### Superposition
 
-A qubit can exist in multiple states simultaneously.
-For example:
+Superposition is a fundamental principle of quantum mechanics in which a qubit can exist in multiple states simultaneously.
+Rather than being strictly in one state or another, the qubit maintains a combination of possibilities until a measurement is performed.
 
-[
-|+\rangle = \frac{|0\rangle + |1\rangle}{\sqrt{2}}
-]
-
-This state represents an equal superposition of |0⟩ and |1⟩.
+This property is what allows quantum systems to process information in ways that differ fundamentally from classical systems.
 
 ---
 
 ### Measurement and Probability
 
-Quantum measurement follows the **Born rule**:
+Measurement in quantum mechanics plays a unique role: it not only reveals information about the system but also alters its state.
+When a qubit is measured, it collapses into one of its possible basis states.
 
-[
-P(|0\rangle) = |\langle 0|\psi\rangle|^2 = |\alpha|^2
-]
-
-[
-P(|1\rangle) = |\langle 1|\psi\rangle|^2 = |\beta|^2
-]
-
-Measurement collapses the qubit into one of the basis states, with probabilities determined by the squared amplitudes.
+The outcome of a measurement is not deterministic. Instead, each possible result occurs with a probability determined by the qubit’s state prior to measurement. This probabilistic behavior is a core aspect of quantum theory.
 
 ---
 
 ## Computational Validation
 
-To reinforce the theoretical concepts, this project includes a **Jupyter Notebook** using **Qiskit**, where:
+To reinforce the theoretical concepts, this project includes a **Jupyter Notebook** implemented with **Qiskit**, where:
 
-* Quantum circuits are constructed
-* Superposition is created using Hadamard gates
-* Entangled Bell states are generated
-* Measurement results are visualized using histograms
+* Quantum circuits are constructed programmatically
+* Superposition is created using quantum gates
+* Entangled states are generated and analyzed
+* Measurement results are visualized through histograms
 
-All simulations are performed on classical hardware using quantum simulators.
+All experiments are executed using quantum simulators running on classical hardware.
 
 ---
 
@@ -109,9 +85,8 @@ All simulations are performed on classical hardware using quantum simulators.
 ## Project Structure
 
 ```
-├── Atividade_01.ipynb   # Conceptual explanations + Qiskit simulations
+├── Atividade_01.ipynb   # Conceptual explanations and Qiskit simulations
 ├── README.md            # Project documentation
 ```
 
 ---
-
